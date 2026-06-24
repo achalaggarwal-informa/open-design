@@ -1,0 +1,40 @@
+{
+  "candidateId": "e04741d0-b0e5-4130-a367-083c6cb840ee",
+  "projectId": "ds-ucp-t-f-design-system",
+  "runId": "528e6520-006d-46ea-a08a-5e12cfef2f91",
+  "conversationId": "b9f4beec-2e19-4e0e-aa9d-1a9c581847e6",
+  "provenance": {
+    "summary": "Detected from SKILL.md, ui_kits/app/README.md, README.md, context/local-code/design-system.md after a successful run.",
+    "detectedAt": 1782277773370
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 6891,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 5259,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 7664,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/local-code/design-system.md",
+      "label": "context/local-code/design-system.md",
+      "size": 35541,
+      "copied": true
+    }
+  ]
+}

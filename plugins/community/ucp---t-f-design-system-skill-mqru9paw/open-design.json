@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "ucp---t-f-design-system-skill-mqru9paw",
+  "title": "UCP - T&F Design System Skill",
+  "version": "0.1.0",
+  "description": "--- name: ucp-tf-design-system description: Taylor & Francis academic publishing design system — Indigo/Aleo brand, CVA-based Button/Badge, Radix UI components, Open Sans Variable + Aleo typography. user-invocable: true ",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
